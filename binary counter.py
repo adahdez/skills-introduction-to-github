@@ -5,7 +5,7 @@ LED3 = Pin(17, Pin.OUT)
 LED4 = Pin(16, Pin.OUT)
 LED1 = Pin(14, Pin.OUT)
 while True:
-    for numbers in range(256):
+    for numbers in range(16):
         LED4.value(numbers & 1)
         LED3.value((numbers>>1) & 1)
         LED2.value((numbers>>2) & 1)
